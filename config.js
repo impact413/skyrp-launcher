@@ -4,6 +4,6 @@
 // Collez ensuite le lien direct ici, du type :
 //   https://github.com/VOTRE-PSEUDO/skyrp-launcher/releases/latest/download/SkyRP.exe
 window.SKYRP = {
-  lien: "",
-  version: ""
+  lien: "https://github.com/TON-PSEUDO/skyrp-launcher/releases/latest/download/SkyRP.exe",
+  version: "1.0"
 };
